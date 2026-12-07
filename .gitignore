@@ -1,0 +1,16 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and editor files
+.env
+.vscode/
+.idea/
+
+# Screenshots captured by the running program
+universe_explorer_*.png
